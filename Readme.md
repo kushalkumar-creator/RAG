@@ -25,26 +25,7 @@ The application has two main stages:
 The flowchart below shows the document-ingestion and question-answering
 paths.
 
-```mermaid
-flowchart TD
-    subgraph Ingestion["Document ingestion"]
-        A["PDF data source"] --> B["Load PDF and split into chunks"]
-        B --> C["Generate document embeddings"]
-        C --> D[("Qdrant vector store")]
-    end
-
-    subgraph Retrieval["Question answering"]
-        E["User question"] --> F["Generate question embedding"]
-        F --> G["Similarity search"]
-        D --> G
-        G --> H["Relevant document chunks"]
-        H --> I["Build context and prompt"]
-        E --> I
-        I --> J["Google Gemini 2.5 Flash"]
-        J --> K["JSON response"]
-        K --> L["Display answer"]
-    end
-```
+![Animated RAG pipeline flowchart](./flowchart.svg)
 
 ## Tech stack
 
