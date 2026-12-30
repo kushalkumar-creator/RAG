@@ -194,10 +194,3 @@ Type `bye` to exit the question loop.
   unavailable Qdrant instances.
 - Move model names, collection settings, and chunk parameters into
   configuration.
-
-## License
-
-Add a license before making the repository public. If you intend others
-to reuse the project, the [MIT
-License](https://choosealicense.com/licenses/mit/) is a common
-permissive option.
